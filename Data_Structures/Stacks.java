@@ -1,5 +1,4 @@
 import java.util.Queue;
-import java.util.ArrayList;
 import java.util.Stack;
 
 public class Stacks {
@@ -35,7 +34,7 @@ public class Stacks {
 
     public static void evaluate(String s) {
         // evaluete a postfix expression
-        Stack<String> ops = new Stack<String>();
+        // Stack<String> ops = new Stack<String>();
         while (!s.isEmpty()) {
             // if(Integer.parseInt(s[s.length()-1]).)
         }
