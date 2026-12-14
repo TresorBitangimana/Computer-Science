@@ -1,0 +1,126 @@
+Exam 3 info:
+    Dec 15 @ 11:00-1:30
+    1 blank page sheet of handwriten notes
+
+Types of Questios:
+    True/False
+    Multuple choice
+    Fill in the blanks
+    Short Answer questions
+    Programming in: C, Makefiles
+        write functions that does ...
+C programming:
+    1:
+        how to invoke the compiler
+        know common compiler flags
+    2:
+        know the program structure of a c file
+            includes
+            defines
+            Types
+            function prototypes
+            function (definition)
+    3:
+        main function
+            main()
+            entry point
+            command line arguments (int argc, char *argv[])
+            return(), exit()
+    4:
+        language features
+            review data type 
+                (size in bit)
+                char (8), short int (16),  int (32), long (64), float (32), double (64), char*
+                Strings are NULL terminated arrays of char (/0)
+            Structures (struct)
+                example:
+                    struct rational_t{
+                        int num;
+                        int denom;
+                    };
+                    struct rational_t a;
+                    struct rational_t points[100];
+                    a.num;
+                    a.denom;
+        typedef
+            typedef [old name] [new name];
+            typedef struct rational_t Rational;
+            Rational values[200];
+    5:
+        Review example programs with respect to data type
+        5.5 review stack example from class
+    6: 
+        pointers
+            An indirect reference to a memory location.
+            *  :
+                declaring a pointers
+                derefencing a pointer
+            &  :
+                gets the address of a variable
+            -> :
+                used to access fieds of a struct from a pointer
+
+    7:
+        Control structure
+            if
+            if-else
+            switch (cannon switch on a string)
+            while
+            for 
+            do-while
+            go-to
+    8:
+        Anatomy of a function
+            (header)
+            return_type function_name (perimeter list){
+                (body)
+                ...function_body...
+                return return_type(variable)
+            }
+    
+    9:
+        Library functions
+            know function for 
+                <stdio.h>
+                <stdlib.h>
+                <math.h> (gcc foo.c -lm)
+                <string.h>
+                <ctype.h>
+    10:
+        files
+            file navigation
+            opening - closing files
+            file navigation functions
+Makefiles
+    Given a multu-module C program, you should be able to write a make file for it 
+        ______: __________
+            __________________
+        target: dependencies (required files)
+            commands
+            first character of the target has to be in colunm 1
+    Review Makefile examples
+        Review Multi-module Makefile examples
+        creating a single executable from multiple executables.
+        check github for example
+    Macros examples:
+        CC=gcc
+    Review  
+        $@
+        $<
+        $^
+        clean target
+        .PHONY
+Git/github
+    git init 
+        status
+        add
+        commit
+        push
+        pull
+        branch
+        switch
+        merge
+Docker
+    the basics
+    what is an image/ what is a container/ how are they alike/different
+    commands (unlikely)
